@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Чем StatelessWidget отличается от StatefulWidget?",
+    "options": ["Stateless не имеет состояния, Stateful имеет внутреннее состояние", "Stateless использует больше памяти", "Stateful нельзя использовать в дереве виджетов", "Разницы нет, это синонимы"],
+    "correctIndex": 0,
+    "topic": "widgets"
+  },
+  {
+    "text": "Какой тип данных в Dart используется для представления целых чисел?",
+    "options": ["int", "num", "Integer", "double"],
+    "correctIndex": 0,
+    "topic": "dart_basics"
+  },
+  {
+    "text": "Что такое BuildContext в Flutter?",
+    "options": ["Местоположение виджета в дереве виджетов", "Контекст сборки приложения", "Настройки темы приложения", "Конфигурация устройства"],
+    "correctIndex": 0,
+    "topic": "widgets"
+  },
+  {
+    "text": "Как объявить переменную, которая не может быть изменена после инициализации?",
+    "options": ["final или const", "var", "dynamic", "static"],
+    "correctIndex": 0,
+    "topic": "dart_basics"
+  },
+  {
+    "text": "Для чего используется файл pubspec.yaml?",
+    "options": ["Для управления зависимостями и метаданными проекта", "Для настройки Android-манифеста", "Для описания UI-компонентов", "Для хранения конфигурации базы данных"],
+    "correctIndex": 0,
+    "topic": "project_structure"
+  },
+  {
+    "text": "Что делает метод setState()?",
+    "options": ["Сообщает Flutter, что состояние изменилось и нужно перестроить виджет", "Изменяет состояние без перерисовки", "Сохраняет состояние в постоянное хранилище", "Инициализирует новое состояние"],
+    "correctIndex": 0,
+    "topic": "widgets"
+  },
+  {
+    "text": "Какой пакет чаще всего используется для HTTP-запросов в Flutter?",
+    "options": ["http", "dio", "requests", "fetch"],
+    "correctIndex": 0,
+    "topic": "architecture"
+  },
+  {
+    "text": "Что такое Future в Dart?",
+    "options": ["Объект, представляющий отложенное вычисление или асинхронную операцию", "Ключевое слово для создания потоков", "Тип данных для хранения даты в будущем", "Функция для прогнозирования значений"],
+    "correctIndex": 0,
+    "topic": "dart_basics"
+  },
+  {
+    "text": "В какой папке обычно размещаются изображения в Flutter-проекте?",
+    "options": ["assets/images/", "lib/images/", "res/drawable/", "images/"],
+    "correctIndex": 0,
+    "topic": "project_structure"
+  },
+  {
+    "text": "Какой виджет используется для навигации между экранами?",
+    "options": ["Navigator", "Router", "ScreenManager", "PageController"],
+    "correctIndex": 0,
+    "topic": "architecture"
+  }
+]
